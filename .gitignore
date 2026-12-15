@@ -1,0 +1,4 @@
+# Composer downloads: rebuild with `composer install`
+vendor/
+.DS_Store
+*~
